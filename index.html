@@ -1,1 +1,101 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>My Site</title></head><body><h1>Hello, world!</h1></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JJbypass</title>
+
+<!-- CHANGE YOUR DISCORD LINK HERE (updates both Discord buttons) -->
+<script>
+  const DISCORD_LINK = "https://discord.gg/yourvanity";
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #0f0f0f;
+    color: #fff;
+    font-family: "Work Sans", system-ui, sans-serif;
+  }
+  a { color: inherit; text-decoration: none; }
+  a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+  nav {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    font-size: 15px;
+  }
+  .brand { font-weight: 800; font-size: 18px; }
+  .nav-link { color: #a3a3a3; }
+  .nav-link:hover { color: #fff; }
+  .nav-buy { margin-left: auto; font-weight: 800; }
+
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 64px 24px 120px;
+    background-image: radial-gradient(#2c2c2c 1px, transparent 1.5px);
+    background-size: 26px 26px;
+  }
+  h1 { font-size: clamp(48px, 11vw, 80px); font-weight: 800; line-height: 1.1; }
+  p { margin-top: 20px; font-size: 20px; color: #a3a3a3; }
+
+  .buttons {
+    margin-top: 44px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 162px;
+    height: 46px;
+    border: 1px solid #444;
+    border-radius: 4px;
+    background: #141414;
+    font-weight: 800;
+    font-size: 15px;
+  }
+  .btn:hover { background: #222; }
+  .btn.primary { background: #fff; border-color: #fff; color: #0f0f0f; }
+  .btn.primary:hover { background: #ddd; }
+</style>
+</head>
+<body>
+  <nav>
+    <a class="brand" href="#">JJbypass</a>
+    <a class="nav-link discord" href="#" target="_blank" rel="noopener">Discord</a>
+    <a class="nav-buy" href="#">Purchase</a>
+  </nav>
+
+  <main>
+    <h1>JJbypass</h1>
+    <p>#1 bypassing server.</p>
+    <div class="buttons">
+      <a class="btn primary" href="#">Purchase</a>
+      <a class="btn discord" href="#" target="_blank" rel="noopener">Discord</a>
+    </div>
+  </main>
+
+  <script>
+    document.querySelectorAll(".discord").forEach(a => a.href = DISCORD_LINK);
+  </script>
+</body>
+</html>
